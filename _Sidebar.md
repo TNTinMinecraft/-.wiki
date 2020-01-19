@@ -1,1 +1,1 @@
-123
+这是一个bilibili的up TNTInMinecraft视频Wiki。里面有许多视频里的资料和文件，因为b站不让发链接QAQ(小声)。
